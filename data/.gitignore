@@ -1,0 +1,13 @@
+# 1. Block the entire data folder so no CSVs get uploaded
+data/
+
+# 2. Block any CSV or Excel files anywhere in the project (just in case)
+*.csv
+*.xlsx
+
+# 3. Block hidden Jupyter Notebook cache files (these are junk files)
+.ipynb_checkpoints/
+
+# 4. Block Python environment files (if you use them later)
+__pycache__/
+*.pyc
